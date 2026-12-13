@@ -109,10 +109,15 @@ body {
 
   .letter {
     min-height: 420px;
-    height: min(600px, calc(100svh - 56px));
+    height: auto;
     padding: 38px 26px 78px 58px;
     font-size: 1rem;
     line-height: 1.8rem;
+    overflow: visible;
+  }
+
+  .letter p {
+    min-height: 0;
   }
 
   .letter::before {
